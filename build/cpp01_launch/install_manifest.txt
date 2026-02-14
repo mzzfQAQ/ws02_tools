@@ -1,3 +1,4 @@
+/home/lrm/ws02_tools/install/cpp01_launch/share/cpp01_launch/launch/py/py01_helloworld_launch.py
 /home/lrm/ws02_tools/install/cpp01_launch/share/ament_index/resource_index/package_run_dependencies/cpp01_launch
 /home/lrm/ws02_tools/install/cpp01_launch/share/ament_index/resource_index/parent_prefix_path/cpp01_launch
 /home/lrm/ws02_tools/install/cpp01_launch/share/cpp01_launch/environment/ament_prefix_path.sh
